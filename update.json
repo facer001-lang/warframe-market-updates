@@ -1,11 +1,11 @@
 {
-  "notes": "开核桃修复：RapidOCR路径修复真加载（识别大幅提升）+Esc全局关闭/快捷键再按关闭+按钮移最下面中央+价格框下挪露玩家名",
-  "version": "1.4.0",
-  "zipUrl": "https://warframe-market.go.altare.global/download/wf-update-140.zip",
+  "notes": "开核桃：标题条移最下面+Esc低级钩子兜底真关闭；上架定价新逻辑（前24小时均价-1与最低价对比）",
+  "version": "1.4.1",
+  "zipUrl": "https://warframe-market.go.altare.global/download/wf-update-141.zip",
   "zipUrls": [
-    "https://warframe-market.go.altare.global/download/wf-update-140.zip",
-    "https://testingcf.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-140.zip",
-    "https://gcore.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-140.zip",
-    "https://fastly.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-140.zip"
+    "https://warframe-market.go.altare.global/download/wf-update-141.zip",
+    "https://testingcf.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-141.zip",
+    "https://gcore.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-141.zip",
+    "https://fastly.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-141.zip"
   ]
 }
