@@ -1,11 +1,11 @@
 {
-  "notes": "开核桃：标题条移最下面+Esc低级钩子兜底真关闭；上架定价新逻辑（前24小时均价-1与最低价对比）",
-  "version": "1.4.1",
-  "zipUrl": "https://warframe-market.go.altare.global/download/wf-update-141.zip",
+  "notes": "新增核桃图栏：古前中后刷遗物节点（官方掉落表实时抓取）+快图/挂机图/钢铁之路切换",
+  "version": "1.4.2",
+  "zipUrl": "https://warframe-market.go.altare.global/download/wf-update-142.zip",
   "zipUrls": [
-    "https://warframe-market.go.altare.global/download/wf-update-141.zip",
-    "https://testingcf.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-141.zip",
-    "https://gcore.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-141.zip",
-    "https://fastly.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-141.zip"
+    "https://warframe-market.go.altare.global/download/wf-update-142.zip",
+    "https://testingcf.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-142.zip",
+    "https://gcore.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-142.zip",
+    "https://fastly.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-142.zip"
   ]
 }
