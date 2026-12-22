@@ -1,11 +1,11 @@
 {
-  "notes": "新增核桃图栏：古前中后刷遗物节点（官方掉落表实时抓取）+快图/挂机图/钢铁之路切换",
-  "version": "1.4.2",
-  "zipUrl": "https://warframe-market.go.altare.global/download/wf-update-142.zip",
+  "notes": "核桃图改实时裂缝：古前中后+全能现在裂缝、剩余时间、快图/挂机图筛选、钢铁之路切换两套裂缝",
+  "version": "1.4.4",
+  "zipUrl": "https://warframe-market.go.altare.global/download/wf-update-144.zip",
   "zipUrls": [
-    "https://warframe-market.go.altare.global/download/wf-update-142.zip",
-    "https://testingcf.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-142.zip",
-    "https://gcore.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-142.zip",
-    "https://fastly.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-142.zip"
+    "https://warframe-market.go.altare.global/download/wf-update-144.zip",
+    "https://testingcf.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-144.zip",
+    "https://gcore.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-144.zip",
+    "https://fastly.jsdelivr.net/gh/facer001-lang/warframe-market-updates@main/wf-update-144.zip"
   ]
 }
